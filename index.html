@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CashBalPay Demo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <div class="card login-card" id="loginCard">
+      <h1>CashBalPay</h1>
+      <p class="subtitle">Login Portal</p>
+
+      <input type="text" id="user" placeholder="User ID" />
+      <input type="password" id="pass" placeholder="Password" />
+      <button onclick="login()">Sign In</button>
+
+      <p class="error" id="errorMsg"></p>
+    </div>
+
+    <div class="card dashboard-card" id="dashboardCard" style="display:none;">
+
+      <div class="header-row">
+        <div>
+          <h1 class="statement-title">Statement of Account</h1>
+          <p class="to-line">To: <strong>Brian Tolmman</strong></p>
+        </div>
+      </div>
+
+      <div class="notification-box">
+        <h3>$6,000 Withdrawal Request</h3>
+        <p>
+          Your $6,000 withdrawal is ready and it’ll be deposited to your cashapp as soon as you confirm the withdrawal
+          on your cashapp email.
+        </p>
+        <p class="muted">
+          Contact hiddwallet.com for more information.
+        </p>
+      </div>
+
+      <div class="info-box">
+        <p>
+          For assistance regarding your account, please contact our support team.
+        </p>
+      </div>
+
+      <div class="actions">
+        <!-- <button onclick="simulateConfirm()">Simulate Confirmation</button> -->
+        <button class="ghost" onclick="logout()">Logout</button>
+      </div>
+
+      <div id="successMsg" class="success"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
